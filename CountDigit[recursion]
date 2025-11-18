@@ -1,0 +1,7 @@
+def digit(n):
+    if n==0:
+        return 0
+    return 1+digit(n//10)
+num=int(input("Enter the number: "))
+print(digit(num))
+    

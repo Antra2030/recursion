@@ -1,0 +1,23 @@
+def factorial(n):
+    if (n==0 or n==1):
+        return 1
+    else:
+        return n* factorial(n-1)
+
+num=int(input("enter Number "))
+print("factorial of",num,"is",factorial(num))
+
+# fibonacci series
+
+def f(n):
+    if n <= 1:
+        return n
+    else:
+        return f(n-1) + f(n-2)
+num=int(input("Enter number "))
+print(f(num))
+
+
+
+
+
